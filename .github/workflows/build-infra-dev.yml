@@ -1,0 +1,11 @@
+name: build-infra-dev
+
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Building infrastructure for development environment..."
